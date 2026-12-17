@@ -24,7 +24,7 @@ import org.cysecurity.cspf.jvl.model.DBConnect;
  * @author breakthesec
  */
 public class Register extends HttpServlet {
-
+    private static final String CLIENT_SECRET = "123456";
     /**
      * Processes requests for both HTTP <code>GET</code> and <code>POST</code>
      * methods.
